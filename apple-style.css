@@ -280,6 +280,8 @@
 }
 
 .article-title {
+  text-align: center;
+  margin-left: 12px;
   color: #1d1d1f;
   font-size: 48px;
   font-weight: 600;
